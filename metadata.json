@@ -1,0 +1,7 @@
+{
+  "name": "Nova AI - Intelligence Platform",
+  "description": "A comprehensive AI assistant platform featuring real-time natural language processing, advanced machine learning analytics, and multi-platform deployment capabilities.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
